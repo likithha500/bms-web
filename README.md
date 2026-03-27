@@ -51,8 +51,8 @@ Fork the repository\
 Create a new branch\
 Make changes\
 Commit updates\
-Submit a Pull Request\
-💡 Additional Ideas & Innovations (Mandatory)\
+Submit a Pull Request
+# 💡 Additional Ideas & Innovations 
 🧠 AI-powered chatbot for student support\
 📊 Personalized student dashboard\
 🗓️ Smart timetable generator\
@@ -62,7 +62,7 @@ Submit a Pull Request\
 📚 Integrated learning management system\
 📍 Interactive campus navigation map\
 🧾 Online fee payment integration\
-🌍 Multi-language support\
+🌍 Multi-language support
 # 🔮 Future Scope
 Chatbot - voice enabled + multilingual\
 Interactive 3D Campus Tour\
