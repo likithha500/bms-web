@@ -22,10 +22,10 @@ Deployment: Local\
 🔍 SEO-friendly architecture\
 🛠️ How to Run Locally\
 # Clone the repository
-git clone <YOUR_GITHUB_REPO_URL>
+git clone <https://github.com/marmikjain5/bms-web.git>
 
 # Navigate into the project
-cd <PROJECT_NAME>
+cd <bms-web>
 
 # Install dependencies
 npm install
